@@ -49,6 +49,8 @@ The market comparator compounds `Mkt-RF + RF` from the [daily Fama/French Resear
 
 Missing observations retain their status in `case_horizon.csv` and `coverage.csv`; none is filled with a zero return.
 
+Nothing in this repository is investment advice.
+
 ## Sources and terms of use
 
 Prices come from [Yahoo Finance through yfinance](https://ranaroussi.github.io/yfinance/), which documents the download interface. Factors come from [Kenneth French's Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). Offer prices have a link to the final [SEC](https://www.sec.gov/edgar/search/) prospectus for each case in `cohort.json`. Check each provider's terms before redistributing its data: this package distributes the procedure and source references, not the downloaded series.

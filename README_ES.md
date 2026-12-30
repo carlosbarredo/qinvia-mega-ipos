@@ -49,6 +49,8 @@ El comparador de mercado acumula `Mkt-RF + RF` de [Fama/French Research Data Fac
 
 Las ausencias siempre conservan su estado en `case_horizon.csv` y `coverage.csv`; ninguna se rellena con retorno cero.
 
+Nada de lo aquí publicado constituye asesoramiento de inversión.
+
 ## Fuentes y condiciones de uso
 
 Los precios proceden de [Yahoo Finance mediante yfinance](https://ranaroussi.github.io/yfinance/); la biblioteca documenta su interfaz de descarga. Los factores provienen de la [Data Library de Kenneth French](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). Los precios de oferta se acreditan con un enlace al prospecto final de la [SEC](https://www.sec.gov/edgar/search/) por caso en `cohort.json`. Consulta las condiciones de cada proveedor antes de redistribuir sus datos: este paquete distribuye el procedimiento y las referencias, no las series descargadas.
